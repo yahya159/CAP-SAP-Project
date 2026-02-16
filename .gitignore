@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+package-lock.json
+npm-debug.log
+yarn-error.log
+
+# Database
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Build outputs
+dist/
+build/
+*.tgz
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Development
+.turbo/
+coverage/
+.nyc_output/
+
+# Generated files
+gen/
+srv/external/
+app/*/dist/
+app/*/node_modules/
+
+# Logs
+logs/
+*.log
